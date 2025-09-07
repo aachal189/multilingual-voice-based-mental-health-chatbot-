@@ -1,0 +1,43 @@
+# requirements.txt
+# --- Web / Frontend ---
+streamlit==1.37.0
+flask==3.0.3
+fastapi==0.112.2
+uvicorn==0.30.6
+
+# --- LangChain & LangGraph ---
+langchain==0.3.7
+langchain-core==0.3.39
+langchain-community==0.3.7
+langchain-text-splitters==0.3.2
+langchain-google-genai==2.0.10
+google-generativeai==0.8.3
+langgraph==0.3.0
+
+
+# --- Google Gemini ---
+
+python-dotenv==1.0.1
+
+# --- Machine Learning / AI ---
+scikit-learn==1.5.2
+numpy==1.26.4
+pandas==2.2.2
+torch==2.3.1
+transformers==4.43.3
+accelerate==0.33.0
+trl==0.9.6
+peft==0.11.1
+unsloth==2024.8
+
+# --- Computer Vision ---
+opencv-python==4.10.0.84
+mediapipe==0.10.14
+
+# --- Experiment Tracking ---
+wandb==0.17.9
+
+# --- Utilities ---
+datasets==2.21.0
+huggingface-hub==0.24.6
+kaggle==1.6.14
